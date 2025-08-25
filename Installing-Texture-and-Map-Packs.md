@@ -36,13 +36,13 @@ Once opened, find the line that looks like this:
         <overlays />
 ```
 
-This should usually be on or near line #8. You will replace that line with the packs you want to load, in order, separated by commas. If you followed my advice above, the new line would look like the following:
+This should usually be on or near line #8. You will replace that line with the folder names of the packs you want to load, in order, separated by commas. If you followed my advice above, the new line would look like the following:
 
 ```
         <overlays>AshenbubsHD-Basic,NextHD</overlays>
 ```
 
-_Note: If you do *not* have a settings.xml file, it just means you haven't loaded XIPivot yet. This file is generated automatically on load if it does not exist, so this is the easiest way to get it._
+_Note: If you do *not* have a settings.xml file, it just means you haven't loaded XIPivot yet. This file is generated automatically on load if it does not exist, so this is the easiest way to get it. Just run `//lua load XIPivot` in the chat window._
 
 Once done, save the file and feel free to close your editor.
 
