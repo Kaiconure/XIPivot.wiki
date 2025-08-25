@@ -14,7 +14,7 @@ lua load xipivot
 ```
 
 ## 2. Get some texture packs
-Download the texture packs you want. I recommend [AshenbubsHD-Basic](https://www.nexusmods.com/finalfantasy11/mods/1?tab=files) and [NextHD](https://www.nexusmods.com/finalfantasy11/mods/12?tab=files) (*not* the lore-friendly pack if you want map mods).
+Download the texture packs you want. I recommend [AshenbubsHD-Basic](https://www.nexusmods.com/finalfantasy11/mods/1?tab=files) and [NextHD](https://www.nexusmods.com/finalfantasy11/mods/12?tab=files) (*not* the lore-friendly pack if you want map annotations).
 
 Once you have your packs, install them to your XIPivot root folder. Again, by default this will be _Windower4/addons/XIPivot/data/DATs_, but you can change that using my updated version.
 
