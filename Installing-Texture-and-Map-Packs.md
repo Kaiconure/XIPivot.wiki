@@ -52,7 +52,7 @@ At this point, you will need to reload XIPivot. This is necessary anytime you've
 //lua reload XIPivot
 ```
 
-You will _always_ need to zone in order to see dat file updates, so do now.
+You will _always_ need to zone in order to see dat file updates, so do that now.
 
 ## 4. Wrapping it up
 At this point, you should be happily loading your new texture packs or mods. NextHD is what gives you annotated maps, so you should see that in both the in-game map and the FFXIDB map overlay.
