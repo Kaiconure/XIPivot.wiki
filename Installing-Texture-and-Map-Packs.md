@@ -61,7 +61,7 @@ Enjoy!
 
 <img width="792" height="392" alt="image" src="https://github.com/user-attachments/assets/89c12277-de81-4cc1-b6b3-4d2401fa65bf" />
 
-<img width="1056" height="514" alt="image" src="https://github.com/user-attachments/assets/86009d57-8bd2-4a79-afd0-f7c110964a6b" />
+<img alt="image" src="https://github.com/user-attachments/assets/86009d57-8bd2-4a79-afd0-f7c110964a6b" />
 
 
 
