@@ -58,3 +58,10 @@ You will _always_ need to zone in order to see dat file updates, so do that now.
 At this point, you should be happily loading your new texture packs or mods. NextHD is what gives you annotated maps, so you should see that in both the in-game map and the FFXIDB map overlay.
 
 Enjoy!
+
+<img width="792" height="392" alt="image" src="https://github.com/user-attachments/assets/89c12277-de81-4cc1-b6b3-4d2401fa65bf" />
+
+<img width="1056" height="514" alt="image" src="https://github.com/user-attachments/assets/86009d57-8bd2-4a79-afd0-f7c110964a6b" />
+
+
+
